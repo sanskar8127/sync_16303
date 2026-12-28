@@ -1,0 +1,22 @@
+{
+  "id": "dbd30594-e07d-4a86-877d-a4420aa1bf15",
+  "name": "trans_new",
+  "pipeline_id": null,
+  "type": 4,
+  "destination_connector": "postgresql",
+  "trigger": {
+    "type": ""
+  },
+  "alerts": {
+    "send_email": false,
+    "email_to": "sanskarg@cdata.com",
+    "email_error_only": false
+  },
+  "properties": {
+    "enable_parallel_processing": false,
+    "worker_pool": 2,
+    "verbosity": 2,
+    "command_timeout": 300
+  },
+  "labels": []
+}

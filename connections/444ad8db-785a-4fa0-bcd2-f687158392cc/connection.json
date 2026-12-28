@@ -1,0 +1,19 @@
+{
+  "id": "444ad8db-785a-4fa0-bcd2-f687158392cc",
+  "display_name": "fvf ertrg",
+  "name": "fvfertrg",
+  "connector": {
+    "name": "CData API",
+    "version": "latest"
+  },
+  "properties": {
+    "AuthScheme": "None"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 0,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 1
+  }
+}
