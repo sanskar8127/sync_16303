@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {
+      "id": 1037645365052051457,
+      "job_id": "6e4c1043-2a4e-45c5-92eb-8e2e4777cdc3",
+      "query": "t1",
+      "is_active": true
+    },
+    {
+      "id": 1037645365052051459,
+      "job_id": "6e4c1043-2a4e-45c5-92eb-8e2e4777cdc3",
+      "query": "t2",
+      "is_active": true
+    },
+    {
+      "id": 1037645365052051461,
+      "job_id": "6e4c1043-2a4e-45c5-92eb-8e2e4777cdc3",
+      "query": "t3",
+      "is_active": true
+    }
+  ]
+}

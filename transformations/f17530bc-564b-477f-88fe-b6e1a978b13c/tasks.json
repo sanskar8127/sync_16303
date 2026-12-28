@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1054000381115371521,
+      "job_id": "f17530bc-564b-477f-88fe-b6e1a978b13c",
+      "query": "insert into db2.mytable values(1111,'rtrt',0)",
+      "is_active": true
+    }
+  ]
+}

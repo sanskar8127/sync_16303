@@ -1,0 +1,142 @@
+{
+  "tasks": [
+    {
+      "id": 1056461960893304833,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [bills] SELECT * FROM [dbo].[bills]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435393,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [abc] SELECT * FROM [db2].[abc]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435395,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [abcblogs] SELECT * FROM [db2].[abcblogs]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435397,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [abcde] SELECT * FROM [db2].[abcde]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435399,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [abcmytable] SELECT * FROM [db2].[abcmytable]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435401,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [abtc] SELECT * FROM [db2].[abtc]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435403,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [account] SELECT * FROM [db2].[account]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435405,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [account2] SELECT * FROM [db2].[account2]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435407,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [accounts] SELECT * FROM [db2].[accounts]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435409,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [activeprofilemetric] SELECT * FROM [db2].[activeprofilemetric]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435411,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [activityslips] SELECT * FROM [db2].[activityslips]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435413,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [additionalnumber] SELECT * FROM [db2].[additionalnumber]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435415,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [aijobrun] SELECT * FROM [db2].[aijobrun]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435417,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [aisle] SELECT * FROM [db2].[aisle]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435419,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [alex] SELECT * FROM [db2].[alex]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435421,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [allagendaitems] SELECT * FROM [db2].[allagendaitems]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435423,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [allcommonpaymaster] SELECT * FROM [db2].[allcommonpaymaster]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435425,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [allocation] SELECT * FROM [db2].[allocation]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435427,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [amantest_summary] SELECT * FROM [db2].[amantest_summary]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435429,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [annotations] SELECT * FROM [db2].[annotations]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435431,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [announcement] SELECT * FROM [db2].[announcement]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435433,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [approvalrequestforms] SELECT * FROM [db2].[approvalrequestforms]",
+      "is_active": true
+    },
+    {
+      "id": 1056462174341435435,
+      "job_id": "a960343d-958c-48ce-a164-91cbf24b35ee",
+      "query": "REPLICATE [asset] SELECT * FROM [db2].[asset]",
+      "is_active": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1055459184155430913,
+      "job_id": "6904d8ba-b0af-4e31-a660-9ad3ae570121",
+      "query": "REPLICATE [cdc_bson] SELECT * FROM [informix].[cdc_bson]",
+      "is_active": true
+    }
+  ]
+}

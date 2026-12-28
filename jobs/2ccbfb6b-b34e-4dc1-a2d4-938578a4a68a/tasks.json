@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1056534537569439744,
+      "job_id": "2ccbfb6b-b34e-4dc1-a2d4-938578a4a68a",
+      "query": "REPLICATE [dbo].[S3_loadfolderjob] WITH OnModified = 'UPSERT' SELECT * FROM [*.csv]",
+      "is_active": true
+    }
+  ]
+}

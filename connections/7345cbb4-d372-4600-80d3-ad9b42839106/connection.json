@@ -1,0 +1,24 @@
+{
+  "id": "7345cbb4-d372-4600-80d3-ad9b42839106",
+  "display_name": "SAP_HANA",
+  "name": "sap_hana",
+  "connector": {
+    "name": "CData SAPHANA",
+    "version": "latest"
+  },
+  "properties": {
+    "Server": "saphana.support.clouddataos.com",
+    "AuthScheme": "Password",
+    "Password": "SECURE:9EuFlyy2SAsyXYQrO/QK+vZjwa4Cvj6G2YM8Og+8MoMo4dEAhrW/TxIHP/UD28e4lKJAjI7ZntNuj+/gBZ3SEqqrxac=",
+    "Database": "SYSTEMDB",
+    "Port": "39017",
+    "User": "SYSTEM"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 5,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 1
+  }
+}

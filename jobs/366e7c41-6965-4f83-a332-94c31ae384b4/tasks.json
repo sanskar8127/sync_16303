@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": 1055489971143708673,
+      "job_id": "366e7c41-6965-4f83-a332-94c31ae384b4",
+      "query": "REPLICATE [abc] SELECT * FROM [db2].[abc]",
+      "is_active": true
+    },
+    {
+      "id": 1055489971143708675,
+      "job_id": "366e7c41-6965-4f83-a332-94c31ae384b4",
+      "query": "REPLICATE [abcblogs] SELECT * FROM [db2].[abcblogs]",
+      "is_active": true
+    },
+    {
+      "id": 1055489971143708677,
+      "job_id": "366e7c41-6965-4f83-a332-94c31ae384b4",
+      "query": "REPLICATE [abcmytable] SELECT * FROM [db2].[abcmytable]",
+      "is_active": true
+    },
+    {
+      "id": 1055489971143708679,
+      "job_id": "366e7c41-6965-4f83-a332-94c31ae384b4",
+      "query": "REPLICATE [account] SELECT * FROM [db2].[account]",
+      "is_active": true
+    },
+    {
+      "id": 1056464801083035649,
+      "job_id": "366e7c41-6965-4f83-a332-94c31ae384b4",
+      "query": "REPLICATE [1mrows] SELECT * FROM [db2].[1mrows]",
+      "is_active": true
+    }
+  ]
+}

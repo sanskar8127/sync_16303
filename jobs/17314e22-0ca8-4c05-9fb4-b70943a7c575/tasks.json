@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {
+      "id": 1056117876064391169,
+      "job_id": "17314e22-0ca8-4c05-9fb4-b70943a7c575",
+      "query": "REPLICATE [SalesInvoice] SELECT * FROM [CRONUS USA, Inc.].[SalesInvoice]",
+      "is_active": true
+    },
+    {
+      "id": 1056117876064391171,
+      "job_id": "17314e22-0ca8-4c05-9fb4-b70943a7c575",
+      "query": "REPLICATE [SalesOrder] SELECT * FROM [CRONUS USA, Inc.].[SalesOrder]",
+      "is_active": true
+    },
+    {
+      "id": 1056117876064391173,
+      "job_id": "17314e22-0ca8-4c05-9fb4-b70943a7c575",
+      "query": "REPLICATE [Company] SELECT * FROM [CRONUS USA, Inc.].[Company]",
+      "is_active": true
+    }
+  ]
+}

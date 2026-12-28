@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    {
+      "id": 1054000911711604737,
+      "job_id": "cb27a65f-f4fd-45b2-9d2b-9d9bff5a64df",
+      "query": "REPLICATE [newtable] SELECT * FROM [db2].[newtable]",
+      "is_active": true
+    },
+    {
+      "id": 1054432886377287681,
+      "job_id": "cb27a65f-f4fd-45b2-9d2b-9d9bff5a64df",
+      "query": "REPLICATE [newtable_check] SELECT * FROM [db2].[newtable_check]",
+      "is_active": true
+    }
+  ]
+}

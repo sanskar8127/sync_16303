@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1055479698861199361,
+      "job_id": "fd76cb5c-9133-4d61-90a5-bd8f4399116c",
+      "query": "REPLICATE [tbl_json] SELECT * FROM [informix].[tbl_json]",
+      "is_active": true
+    }
+  ]
+}

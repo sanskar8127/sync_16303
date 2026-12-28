@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "id": "19ef2358-76f3-4fea-8193-0d84f35a9933",
+      "pipeline_id": "f60de838-fea5-4190-a22e-f39f7022b2ed",
+      "step_type": 1,
+      "index": 1,
+      "entity_id": "ecbaa02c-442f-4857-8122-b3bd2eca2abf",
+      "previous_steps": [],
+      "next_steps": [],
+      "conditions": {}
+    }
+  ]
+}

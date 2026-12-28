@@ -1,0 +1,52 @@
+{
+  "id": "2f7edd8a-fbd1-4cf9-b410-2ea605b74f9e",
+  "name": "job1_editedcloned",
+  "pipeline_id": null,
+  "type": 1,
+  "source_connector": "mysql",
+  "destination_connector": "sqlserver_dest",
+  "schedule": {
+    "enabled": false,
+    "cron": ""
+  },
+  "alerts": {
+    "send_email": false,
+    "email_to": "",
+    "email_error_only": false
+  },
+  "properties": {
+    "enable_parallel_processing": false,
+    "worker_pool": 2,
+    "verbosity": 5,
+    "destination_schema": "dbo",
+    "schema_strategy": "single",
+    "kafka_default_topic": null,
+    "automatic_job_retry": false
+  },
+  "replicate_options": {
+    "replicate_start_date": "4",
+    "replicate_interval": 1,
+    "replicate_interval_unit": "rows",
+    "snapshot_mode": null,
+    "snapshot_size": "1000000",
+    "skip_snapshot": "false",
+    "alter_schema": true,
+    "drop_table": false,
+    "truncate_table_data": false,
+    "table_name_prefix": "",
+    "table_name_suffix": null,
+    "continue_on_error": true,
+    "deletion_behavior": "HardDelete",
+    "insert_mode": null,
+    "auto_truncate_Strings": true,
+    "use_gmt_datetime": false,
+    "command_timeout": 300,
+    "kafka_topic_routing_mode": null,
+    "additional_options": ""
+  },
+  "events": {
+    "pre_job": null,
+    "post_job": null
+  },
+  "labels": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "faa77c1f-50c1-428c-84c6-812ca9cd07e2",
+  "display_name": "fregetg",
+  "name": "fregetg",
+  "connector": {
+    "name": "Informix",
+    "version": "latest"
+  },
+  "properties": {
+    "Database": "testdb",
+    "Password": "SECURE:ZCB2NSLIWMSs6DO5MlJ5AgLNFdwtnqggCFY9rCHyYx6SMucwhK8ay2Fo/cy/2GatNNKtSvBF",
+    "Port": "9088",
+    "DELIMIDENT": "y",
+    "Host": "localhost",
+    "User": "informix"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 0,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 0
+  }
+}

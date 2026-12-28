@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    {
+      "id": 1054437419673325569,
+      "job_id": "d960c0b5-b57f-4d24-a1d4-ff2359a43dad",
+      "query": "REPLICATE [students] SELECT * FROM [db2].[studejnts]",
+      "is_active": true
+    },
+    {
+      "id": 1054437419673325573,
+      "job_id": "d960c0b5-b57f-4d24-a1d4-ff2359a43dad",
+      "query": "REPLICATE [sync11321] SELECT * FROM [db2].[sync11321]",
+      "is_active": true
+    }
+  ]
+}

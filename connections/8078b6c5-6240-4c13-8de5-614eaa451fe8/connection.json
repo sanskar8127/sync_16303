@@ -1,0 +1,25 @@
+{
+  "id": "8078b6c5-6240-4c13-8de5-614eaa451fe8",
+  "display_name": "MySQL",
+  "name": "mysql",
+  "connector": {
+    "name": "CData MySQL",
+    "version": "26.0.9839.0"
+  },
+  "properties": {
+    "Server": "localhost",
+    "AuthScheme": "Password",
+    "Password": "SECURE:mJThhXl9dIbBWaEO1OOh73toMW+oplJWQ6UvKKjI74H6XKgWvrM++d1apbvYKySRhStcQXcNpbie2A==",
+    "Port": "3306",
+    "User": "root"
+  },
+  "labels": [
+    "label1"
+  ],
+  "settings": {
+    "verbosity": 5,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 1
+  }
+}

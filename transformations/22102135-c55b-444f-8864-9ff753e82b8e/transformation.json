@@ -1,0 +1,22 @@
+{
+  "id": "22102135-c55b-444f-8864-9ff753e82b8e",
+  "name": "dbtcore_trans",
+  "pipeline_id": null,
+  "type": 8,
+  "destination_connector": "postgresql",
+  "trigger": {
+    "type": "None"
+  },
+  "alerts": {
+    "send_email": true,
+    "email_to": "sanskarg@cdata.com",
+    "email_error_only": false
+  },
+  "properties": {
+    "enable_parallel_processing": false,
+    "worker_pool": 2,
+    "verbosity": 2,
+    "command_timeout": 300
+  },
+  "labels": []
+}

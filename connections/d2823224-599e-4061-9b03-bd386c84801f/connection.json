@@ -1,0 +1,24 @@
+{
+  "id": "d2823224-599e-4061-9b03-bd386c84801f",
+  "display_name": "oracle_native",
+  "name": "oracle_native",
+  "connector": {
+    "name": "Oracle",
+    "version": "latest"
+  },
+  "properties": {
+    "Server": "syncqa-oracle-do-not-delete.chza6whtw45r.us-east-1.rds.amazonaws.com",
+    "Password": "SECURE:uXl9tLa6x06xCxhK/yfsvztubGd447bDu2L4uHSXzLjGYf02rQB40zqxa73CQGpwwFLdl1QJc7k=",
+    "Port": "1521",
+    "Service": "ORCL",
+    "ConnectionType": "Service Name",
+    "User": "admin"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 0,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 0
+  }
+}
