@@ -1,0 +1,21 @@
+{
+  "id": "1a65afa1-e529-4a6d-93e7-e52fb2119663",
+  "display_name": "csvconn_cloned",
+  "name": "csvconn_cloned",
+  "connector": {
+    "name": "CData CSV",
+    "version": "latest"
+  },
+  "properties": {
+    "AuthScheme": "None",
+    "ConnectionType": "Local",
+    "URI": "C:\\csv_files"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 0,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 0
+  }
+}
