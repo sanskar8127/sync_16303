@@ -1,0 +1,22 @@
+{
+  "id": "4283df6e-ead9-41b8-a418-c72e6d3bb9bc",
+  "name": "Transf_dbt_core_demo",
+  "pipeline_id": null,
+  "type": 8,
+  "destination_connector": "postgresql",
+  "trigger": {
+    "type": ""
+  },
+  "alerts": {
+    "send_email": false,
+    "email_to": "sanskarg@cdata.com",
+    "email_error_only": false
+  },
+  "properties": {
+    "enable_parallel_processing": false,
+    "worker_pool": 2,
+    "verbosity": 2,
+    "command_timeout": 300
+  },
+  "labels": []
+}

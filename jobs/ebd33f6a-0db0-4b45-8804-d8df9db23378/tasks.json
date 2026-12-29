@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {
+      "id": 1058311306739847168,
+      "job_id": "ebd33f6a-0db0-4b45-8804-d8df9db23378",
+      "query": "REPLICATE [customers_c] SELECT * FROM [customers]",
+      "is_active": true
+    },
+    {
+      "id": 1058311306739847169,
+      "job_id": "ebd33f6a-0db0-4b45-8804-d8df9db23378",
+      "query": "REPLICATE [customers]",
+      "is_active": true
+    },
+    {
+      "id": 1058311306739847170,
+      "job_id": "ebd33f6a-0db0-4b45-8804-d8df9db23378",
+      "query": "REPLICATE [customers_d] SELECT * FROM [customers]",
+      "is_active": true
+    }
+  ]
+}

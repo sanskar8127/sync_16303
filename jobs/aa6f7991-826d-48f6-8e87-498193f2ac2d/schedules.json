@@ -1,0 +1,25 @@
+{
+  "schedules": [
+    {
+      "id": "979ed944-2a33-4868-8f0d-8ef9e6eb7d8a",
+      "cron": "5 * * * ?",
+      "enabled": false,
+      "options": null,
+      "index": 2
+    },
+    {
+      "id": "4fa071fe-2f64-4de2-ba30-761c476a7969",
+      "cron": "10 * * * ?",
+      "enabled": false,
+      "options": null,
+      "index": 3
+    },
+    {
+      "id": "d04fbcb4-fab1-49fa-a4ce-8e56a0a8aa3e",
+      "cron": "30 * * * ?",
+      "enabled": false,
+      "options": null,
+      "index": 4
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "98ec82c2-f813-431e-939d-3f2895f9cca1",
+  "display_name": "TEST_jb_src",
+  "name": "test_jb_src",
+  "connector": {
+    "name": "CData CSV",
+    "version": "latest"
+  },
+  "properties": {
+    "AuthScheme": "None",
+    "ConnectionType": "Local",
+    "URI": "C:\\Project2\\sync-test-data\\input"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 0,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 1
+  }
+}

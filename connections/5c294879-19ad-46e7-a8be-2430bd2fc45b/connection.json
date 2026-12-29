@@ -1,0 +1,23 @@
+{
+  "id": "5c294879-19ad-46e7-a8be-2430bd2fc45b",
+  "display_name": "postgres_native_conn",
+  "name": "postgres_native_conn",
+  "connector": {
+    "name": "PostgreSQL",
+    "version": "latest"
+  },
+  "properties": {
+    "Database": "support",
+    "Password": "SECURE:5nH/6eNfHZ5djyHscwN4TcG3Uk82zYlOXEFL/fQ8EOiOQxqra4qh3rfqy3oZb5BXH+9EG5l1zenBbOv8gI2LW+MsPTo=",
+    "Port": "5432",
+    "Host": "postgresql.support.clouddataos.com",
+    "User": "postgres"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 0,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 0
+  }
+}
