@@ -7,7 +7,63 @@
       "index": 1,
       "entity_id": "ecbaa02c-442f-4857-8122-b3bd2eca2abf",
       "previous_steps": [],
+      "next_steps": [
+        "47ff13bf-84ba-4082-a875-708dc43f1bfa"
+      ],
+      "conditions": {}
+    },
+    {
+      "id": "3bd82a84-a5c0-4e20-9b6f-c412e6e15f95",
+      "pipeline_id": "f60de838-fea5-4190-a22e-f39f7022b2ed",
+      "step_type": 1,
+      "index": 1,
+      "entity_id": "27db322e-7a62-4467-ad50-89d0e0779118",
+      "previous_steps": [
+        "0ad0c770-54c7-4459-90b1-10c8fb69159b"
+      ],
       "next_steps": [],
+      "conditions": {}
+    },
+    {
+      "id": "47ff13bf-84ba-4082-a875-708dc43f1bfa",
+      "pipeline_id": "f60de838-fea5-4190-a22e-f39f7022b2ed",
+      "step_type": 1,
+      "index": 1,
+      "entity_id": "cb27a65f-f4fd-45b2-9d2b-9d9bff5a64df",
+      "previous_steps": [
+        "19ef2358-76f3-4fea-8193-0d84f35a9933"
+      ],
+      "next_steps": [
+        "a446c617-86ab-41f0-98be-98e2dee823b9"
+      ],
+      "conditions": {}
+    },
+    {
+      "id": "a446c617-86ab-41f0-98be-98e2dee823b9",
+      "pipeline_id": "f60de838-fea5-4190-a22e-f39f7022b2ed",
+      "step_type": 2,
+      "index": 1,
+      "entity_id": "8be977ed-0475-4ead-bca5-b20ee4b6a0a1",
+      "previous_steps": [
+        "47ff13bf-84ba-4082-a875-708dc43f1bfa"
+      ],
+      "next_steps": [
+        "0ad0c770-54c7-4459-90b1-10c8fb69159b"
+      ],
+      "conditions": {}
+    },
+    {
+      "id": "0ad0c770-54c7-4459-90b1-10c8fb69159b",
+      "pipeline_id": "f60de838-fea5-4190-a22e-f39f7022b2ed",
+      "step_type": 2,
+      "index": 1,
+      "entity_id": "b22fb30c-71f0-43e3-bb66-80907ff37c7a",
+      "previous_steps": [
+        "a446c617-86ab-41f0-98be-98e2dee823b9"
+      ],
+      "next_steps": [
+        "3bd82a84-a5c0-4e20-9b6f-c412e6e15f95"
+      ],
       "conditions": {}
     }
   ]

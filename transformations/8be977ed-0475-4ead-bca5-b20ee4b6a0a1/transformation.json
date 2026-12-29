@@ -1,0 +1,22 @@
+{
+  "id": "8be977ed-0475-4ead-bca5-b20ee4b6a0a1",
+  "name": "transfromation_SQLServer",
+  "pipeline_id": "f60de838-fea5-4190-a22e-f39f7022b2ed",
+  "type": 4,
+  "destination_connector": "sqlserver_dest",
+  "trigger": {
+    "type": "None"
+  },
+  "alerts": {
+    "send_email": false,
+    "email_to": "",
+    "email_error_only": false
+  },
+  "properties": {
+    "enable_parallel_processing": false,
+    "worker_pool": 2,
+    "verbosity": 2,
+    "command_timeout": 300
+  },
+  "labels": []
+}

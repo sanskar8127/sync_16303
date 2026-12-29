@@ -1,7 +1,7 @@
 {
   "id": "cb27a65f-f4fd-45b2-9d2b-9d9bff5a64df",
   "name": "newjobCDC1",
-  "pipeline_id": null,
+  "pipeline_id": "f60de838-fea5-4190-a22e-f39f7022b2ed",
   "type": 11,
   "source_connector": "mysql",
   "destination_connector": "sqlserver_dest",
@@ -11,7 +11,7 @@
   },
   "alerts": {
     "send_email": false,
-    "email_to": "sanskarg@cdata.com",
+    "email_to": "",
     "email_error_only": false
   },
   "properties": {

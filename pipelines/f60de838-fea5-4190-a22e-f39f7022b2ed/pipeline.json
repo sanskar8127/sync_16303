@@ -4,13 +4,13 @@
   "destination": "3ae543cc-d051-4e50-990f-193d18e1873d",
   "schedule": {
     "enabled": false,
-    "cron": null
+    "cron": "schedule it"
   },
   "properties": {},
   "alerts": {
     "send_email_notification": false,
-    "notify_email_subject": null,
-    "notify_email_to": null,
+    "notify_email_subject": "",
+    "notify_email_to": "",
     "email_error_only": false
   },
   "labels": []

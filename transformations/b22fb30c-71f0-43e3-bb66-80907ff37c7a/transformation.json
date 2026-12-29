@@ -1,15 +1,15 @@
 {
   "id": "b22fb30c-71f0-43e3-bb66-80907ff37c7a",
   "name": "dbt_trans1",
-  "pipeline_id": null,
+  "pipeline_id": "f60de838-fea5-4190-a22e-f39f7022b2ed",
   "type": 9,
   "destination_connector": "",
   "trigger": {
-    "type": ""
+    "type": "None"
   },
   "alerts": {
     "send_email": false,
-    "email_to": "sanskarg@cdata.com",
+    "email_to": "",
     "email_error_only": false
   },
   "properties": {
