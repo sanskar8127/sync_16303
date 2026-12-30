@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1058419261711716352,
+      "job_id": "0402853a-33a2-425b-bca8-277256890e4e",
+      "query": "REPLICATE [crew.csv]",
+      "is_active": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "b6a236b6-b3e8-454c-867a-017ada049490",
+  "display_name": "APIconn_new",
+  "name": "apiconn_new",
+  "connector": {
+    "name": "CData API",
+    "version": "latest"
+  },
+  "properties": {
+    "AuthScheme": "None",
+    "URI": "https://dummyjson.com/products"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 5,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 1
+  }
+}

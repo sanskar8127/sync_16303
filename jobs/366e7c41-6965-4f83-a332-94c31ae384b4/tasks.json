@@ -25,9 +25,9 @@
       "is_active": true
     },
     {
-      "id": 1056464801083035649,
+      "id": 1058332269464391681,
       "job_id": "366e7c41-6965-4f83-a332-94c31ae384b4",
-      "query": "REPLICATE [1mrows] SELECT * FROM [db2].[1mrows]",
+      "query": "REPLICATE [abtc] SELECT * FROM [db2].[abtc]",
       "is_active": true
     }
   ]

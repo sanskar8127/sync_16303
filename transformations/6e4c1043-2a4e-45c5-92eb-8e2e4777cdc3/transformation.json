@@ -5,8 +5,7 @@
   "type": 4,
   "destination_connector": "mysql",
   "trigger": {
-    "type": "Scheduled",
-    "cron": "*/1 * * * ?"
+    "type": "None"
   },
   "alerts": {
     "send_email": false,

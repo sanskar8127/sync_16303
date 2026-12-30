@@ -1,0 +1,17 @@
+{
+  "id": "70b94538-4578-47ae-8ccd-a898c74a1cc7",
+  "name": "dsvff",
+  "destination": "8078b6c5-6240-4c13-8de5-614eaa451fe8",
+  "schedule": {
+    "enabled": false,
+    "cron": null
+  },
+  "properties": {},
+  "alerts": {
+    "send_email_notification": false,
+    "notify_email_subject": null,
+    "notify_email_to": null,
+    "email_error_only": false
+  },
+  "labels": []
+}

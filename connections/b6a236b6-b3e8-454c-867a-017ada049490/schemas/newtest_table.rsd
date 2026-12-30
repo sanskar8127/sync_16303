@@ -1,0 +1,47 @@
+<api:script>
+  <api:info title="newtest_table" desc="Generated schema file." xmlns:other="http://apiscript.com/ns?v1">
+    <attr name="availabilityStatus" xs:type="string" readonly="False" />
+    <attr name="brand" xs:type="string" readonly="False" />
+    <attr name="category" xs:type="string" readonly="False" />
+    <attr name="comment" xs:type="string" readonly="False" />
+    <attr name="date" xs:type="datetime" readonly="False" />
+    <attr name="description" xs:type="string" readonly="False" />
+    <attr name="dimensions.depth" xs:type="double" readonly="False" />
+    <attr name="dimensions.height" xs:type="double" readonly="False" />
+    <attr name="dimensions.width" xs:type="double" readonly="False" />
+    <attr name="discountPercentage" xs:type="double" readonly="False" />
+    <attr name="id" xs:type="int" readonly="False" />
+    <attr name="images" xs:type="string" readonly="False" />
+    <attr name="meta.barcode" xs:type="string" readonly="False" />
+    <attr name="meta.createdAt" xs:type="datetime" readonly="False" />
+    <attr name="meta.qrCode" xs:type="string" readonly="False" />
+    <attr name="meta.updatedAt" xs:type="datetime" readonly="False" />
+    <attr name="minimumOrderQuantity" xs:type="int" readonly="False" />
+    <attr name="price" xs:type="double" readonly="False" />
+    <attr name="products:_id" xs:type="string" readonly="False" />
+    <attr name="rating" xs:type="double" readonly="False" />
+    <attr name="returnPolicy" xs:type="string" readonly="False" />
+    <attr name="reviewerEmail" xs:type="string" readonly="False" />
+    <attr name="reviewerName" xs:type="string" readonly="False" />
+    <attr name="reviews.rating" xs:type="int" readonly="False" />
+    <attr name="reviews:_id" xs:type="string" readonly="False" />
+    <attr name="shippingInformation" xs:type="string" readonly="False" />
+    <attr name="sku" xs:type="string" readonly="False" />
+    <attr name="stock" xs:type="int" readonly="False" />
+    <attr name="tags" xs:type="string" readonly="False" />
+    <attr name="thumbnail" xs:type="string" readonly="False" />
+    <attr name="title" xs:type="string" readonly="False" />
+    <attr name="warrantyInformation" xs:type="string" readonly="False" />
+    <attr name="weight" xs:type="int" readonly="False" />
+  </api:info>
+  <api:setc attr="URI" value="https://dummyjson.com/products" />
+  <api:set attr="DataModel" value="FlattenedDocuments" />
+  <api:set attr="Format" value="CSV" />
+  <api:set attr="PageIdColumns" value="True" />
+  <api:set attr="EnablePaging" value="False" />
+  <api:script method="GET">
+    <api:call op="RSSBUS.RESTADOOPS.GETCSVPAGED">
+      <api:push />
+    </api:call>
+  </api:script>
+</api:script>

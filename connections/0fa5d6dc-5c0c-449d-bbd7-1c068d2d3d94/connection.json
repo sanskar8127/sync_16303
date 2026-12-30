@@ -7,10 +7,10 @@
     "version": "latest"
   },
   "properties": {
-    "Server": "postgresql.support.clouddataos.com",
+    "Server": "localhost",
     "AuthScheme": "Password",
-    "Password": "SECURE:LPQnxAMg64++jRAY72R3cnBqeCtpGeKFlmQQi1y41NAX+L9QHXRbPPj/hbe7kMD93bpqPRf5/AZDVEA3+Hg0yFaokVE=",
-    "Database": "support",
+    "Password": "SECURE:564R6vK8Yrvrdliv5EkkIjgFAgeiACDCiqZ4g8b5zq1/c2NuagQPgypIQ+Zjj4973e85dfR1TpEUvA==",
+    "Database": "postgres",
     "User": "postgres"
   },
   "labels": [
