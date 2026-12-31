@@ -1,0 +1,25 @@
+{
+  "id": "348ca081-7648-4ed9-a4af-465ec3b94839",
+  "display_name": "PostgreSQL_conn1",
+  "name": "postgresql_conn1",
+  "connector": {
+    "name": "CData PostgreSQL",
+    "version": "26.0.9839.0"
+  },
+  "properties": {
+    "Server": "localhost",
+    "AuthScheme": "Password",
+    "Password": "SECURE:kP2FiBQTq09u16lYe/Itvui4ObEuKpYiZOAK4PkJ/bqQwKkabBpX8mRg0DOlgdE9KFj+4IYVeY9RRQ==",
+    "Database": "sync_16040",
+    "User": "postgres"
+  },
+  "labels": [
+    "label1"
+  ],
+  "settings": {
+    "verbosity": 3,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 1
+  }
+}

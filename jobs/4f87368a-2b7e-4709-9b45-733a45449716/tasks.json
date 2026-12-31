@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1059076984912613377,
+      "job_id": "4f87368a-2b7e-4709-9b45-733a45449716",
+      "query": "REPLICATE [account] SELECT * FROM [db2].[account]",
+      "is_active": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {
+      "id": 1059058892467736577,
+      "job_id": "7919ccec-3dd1-4e5d-b87a-d370a3ad4e64",
+      "query": "REPLICATE [abtc] SELECT * FROM [db2].[abtc]",
+      "is_active": true
+    },
+    {
+      "id": 1059058892467736579,
+      "job_id": "7919ccec-3dd1-4e5d-b87a-d370a3ad4e64",
+      "query": "REPLICATE [account] SELECT * FROM [db2].[account]",
+      "is_active": true
+    },
+    {
+      "id": 1059058892467736581,
+      "job_id": "7919ccec-3dd1-4e5d-b87a-d370a3ad4e64",
+      "query": "REPLICATE [account2] SELECT * FROM [db2].[account2]",
+      "is_active": true
+    }
+  ]
+}

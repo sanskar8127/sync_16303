@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    {
+      "id": 1059137682598400001,
+      "job_id": "bd92aa5b-9f6f-4486-9d24-6d307f384944",
+      "query": "REPLICATE [city.csv]",
+      "is_active": true
+    },
+    {
+      "id": 1059137682598400003,
+      "job_id": "bd92aa5b-9f6f-4486-9d24-6d307f384944",
+      "query": "REPLICATE [Class.csv]",
+      "is_active": true
+    }
+  ]
+}

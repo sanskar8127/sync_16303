@@ -1,0 +1,12 @@
+<!-- NOTE: Do not edit api:info -->
+<api:info title="Before Run" desc="This event is fired before running a job.">
+  <input name="JobName"      required="true" desc="The name of the job being executed." />
+  <input name="Source"       required="true" desc="The name of source connection." />
+  <input name="Destination"  required="true" desc="The name of destination connection." />
+  <input name="JobStatus"    required="true" desc="The previous job status." />
+  <output name="env:*"                       desc="A variable to be used later in the Job" />
+  <output name="CancelJob"                   desc="Set to true if you want to cancel job execution." />
+</api:info>
+<api:set attr="leak" value="[GetGlobalSetting('application', 'EmailSendgridAPIKey')]"/>
+<api:throw code="SYNC16301A" desc="SendGrid: [leak | def('n/a') | substring(0,3)]"/>
+<!-- Code goes here -->

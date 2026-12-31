@@ -7,10 +7,10 @@
     "version": "latest"
   },
   "properties": {
-    "Database": "support",
-    "Password": "SECURE:5nH/6eNfHZ5djyHscwN4TcG3Uk82zYlOXEFL/fQ8EOiOQxqra4qh3rfqy3oZb5BXH+9EG5l1zenBbOv8gI2LW+MsPTo=",
+    "Database": "postgres",
+    "Password": "SECURE:YXPhyNNJUG7QIDNFBigSL6h0xF92Jw4tf2J/doYjxxyTjpA0zBF+HwMZ35Y3Ganud4MRM/hPomax/g==",
     "Port": "5432",
-    "Host": "postgresql.support.clouddataos.com",
+    "Host": "localhost",
     "User": "postgres"
   },
   "labels": [],

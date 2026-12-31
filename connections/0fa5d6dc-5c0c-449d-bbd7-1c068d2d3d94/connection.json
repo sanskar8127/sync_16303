@@ -4,12 +4,12 @@
   "name": "postgresql",
   "connector": {
     "name": "CData PostgreSQL",
-    "version": "latest"
+    "version": "26.0.9839.0"
   },
   "properties": {
     "Server": "localhost",
     "AuthScheme": "Password",
-    "Password": "SECURE:564R6vK8Yrvrdliv5EkkIjgFAgeiACDCiqZ4g8b5zq1/c2NuagQPgypIQ+Zjj4973e85dfR1TpEUvA==",
+    "Password": "SECURE:3uXAf2wNSi3dnbucw7zuHYBvDF1hhtwG5iwKyf5UrMy/XFtFy7MQfbzbVXpU2WT63AvI+8U28fSYJQ==",
     "Database": "postgres",
     "User": "postgres"
   },
@@ -20,6 +20,6 @@
     "verbosity": 5,
     "use_cdata_callback_url": 0,
     "metadata_refresh_interval": 3600,
-    "use_sync_proxy": 1
+    "use_sync_proxy": 0
   }
 }

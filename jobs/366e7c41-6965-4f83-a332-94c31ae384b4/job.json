@@ -17,7 +17,7 @@
   "properties": {
     "enable_parallel_processing": false,
     "worker_pool": 2,
-    "verbosity": 2,
+    "verbosity": 5,
     "destination_schema": "db2",
     "schema_strategy": "single",
     "kafka_default_topic": null,
@@ -45,7 +45,7 @@
     "additional_options": ""
   },
   "events": {
-    "pre_job": null,
+    "pre_job": "443ff573-bb24-4f6c-9623-3516577760e4",
     "post_job": null
   },
   "labels": []

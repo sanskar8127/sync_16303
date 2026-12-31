@@ -1,0 +1,25 @@
+{
+  "id": "eeb72dcb-f44c-42d3-8a96-fd49e8dfd8d0",
+  "display_name": "CSVconn_new",
+  "name": "csvconn_new",
+  "connector": {
+    "name": "CData CSV",
+    "version": "latest"
+  },
+  "properties": {
+    "AuthScheme": "AwsRootKeys",
+    "AWSAccessKey": "SECURE:sZP21tVB6iyYfk1K8/+oGUxy6UMcd65rigfm9NLUEZziSK6s5qT7h+ynkaZsP3WxsSQ6p1gfOW8cq8m0ruxIi4tFlso=",
+    "AWSSecretKey": "SECURE:ZCTUK1UtL1IdhxX7oPI54xMEdd/bDuSF6e13HviPC0PMr6CHa6PZdIaoWKkeiN521pI/ez1vWj90ixsdkt8shg38TU3vEQ5+ZpTm+XXoEXtoE7V1D7IYmQ==",
+    "ConnectionType": "Amazon S3",
+    "URI": "s3://cdatainternal-donotdelete2"
+  },
+  "labels": [
+    "csvlabel"
+  ],
+  "settings": {
+    "verbosity": 5,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1059137003414753280,
+      "job_id": "3132f912-34ee-48a7-befe-46b001fa724f",
+      "query": "REPLICATE [db2].[CSV_mysql_loadfolderjob] WITH OnModified = 'UPSERT' SELECT * FROM [cus*.csv]",
+      "is_active": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "0e031ba8-675b-4df2-89f5-5a3e30eb4154",
+  "display_name": "Amazon_S3COnn",
+  "name": "amazon_s3conn",
+  "connector": {
+    "name": "Amazon S3",
+    "version": "latest"
+  },
+  "properties": {
+    "AuthScheme": "AwsRootKeys",
+    "AWSAccessKey": "SECURE:LeLn2FtmLP7LbMSxrwBOs7myhQeVtNiNeNEImn6EZYHkwFSEFt9sSf/JiLLlUofhWtaL5EeXJl2jGa/pAgRHoTqAmMQ=",
+    "AWSSecretKey": "SECURE:0QqPaaOqjjuecQVVoRiH9JguxtO6adxFUkXVtIn/KseHreEXNdAdLPJOo/8+bNQT5iJKQmkx3FlfMsYx98ywRG4oi3gn6Cz+WeArV89vb/VlKPocuxgDXA==",
+    "ConnectionType": "Amazon S3",
+    "URI": "s3://cdatainternal-donotdelete2",
+    "AWSRegion": "NORTHERNVIRGINIA"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 0,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 1
+  }
+}

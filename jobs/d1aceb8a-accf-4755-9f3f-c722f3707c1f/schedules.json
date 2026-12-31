@@ -1,0 +1,11 @@
+{
+  "schedules": [
+    {
+      "id": "45962981-b0ed-42cb-95d3-f529829531ee",
+      "cron": "00 12 * * ?",
+      "enabled": true,
+      "options": null,
+      "index": 1
+    }
+  ]
+}

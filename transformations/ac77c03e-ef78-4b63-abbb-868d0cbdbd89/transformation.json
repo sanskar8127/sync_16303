@@ -1,0 +1,22 @@
+{
+  "id": "ac77c03e-ef78-4b63-abbb-868d0cbdbd89",
+  "name": "DBTCORE_test1",
+  "pipeline_id": null,
+  "type": 8,
+  "destination_connector": "postgresql",
+  "trigger": {
+    "type": ""
+  },
+  "alerts": {
+    "send_email": false,
+    "email_to": "sanskarg@cdata.com",
+    "email_error_only": false
+  },
+  "properties": {
+    "enable_parallel_processing": false,
+    "worker_pool": 2,
+    "verbosity": 2,
+    "command_timeout": 300
+  },
+  "labels": []
+}

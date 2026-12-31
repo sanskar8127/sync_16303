@@ -8,7 +8,7 @@
   },
   "properties": {
     "AuthScheme": "None",
-    "URI": "https://dummyjson.com/products"
+    "URI": "https://jsonplaceholder.typicode.com/posts"
   },
   "labels": [],
   "settings": {

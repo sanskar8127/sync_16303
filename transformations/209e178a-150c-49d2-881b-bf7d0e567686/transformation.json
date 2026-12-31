@@ -1,0 +1,22 @@
+{
+  "id": "209e178a-150c-49d2-881b-bf7d0e567686",
+  "name": "dbt_v2_check2",
+  "pipeline_id": null,
+  "type": 8,
+  "destination_connector": "postgresql",
+  "trigger": {
+    "type": "None"
+  },
+  "alerts": {
+    "send_email": false,
+    "email_to": "sanskarg@cdata.com",
+    "email_error_only": false
+  },
+  "properties": {
+    "enable_parallel_processing": false,
+    "worker_pool": 2,
+    "verbosity": 2,
+    "command_timeout": 300
+  },
+  "labels": []
+}

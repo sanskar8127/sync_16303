@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1059138137604886528,
+      "job_id": "6bd0ebab-b54d-4ddd-9722-dbecadcf2905",
+      "query": "REPLICATE [db2].[AmazonS3_MySQL_loadfolder] WITH OnModified = 'UPSERT' SELECT * FROM [CSV-Test*.csv]",
+      "is_active": true
+    }
+  ]
+}

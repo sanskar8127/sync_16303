@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1059109733157441536,
+      "job_id": "d1aceb8a-accf-4755-9f3f-c722f3707c1f",
+      "query": "REPLICATE [informix].[Loadfolder_CSVjobnew] WITH OnModified = 'UPSERT', droptable = 'true' SELECT [Id], [MetaData_CreateTime], [MetaData_LastUpdatedTime], [Name], [ParentRef], [ParentRef_Name], [SubClass], [SyncToken] FROM [te*.csv]",
+      "is_active": true
+    }
+  ]
+}
