@@ -1,6 +1,6 @@
 {
   "id": "348ca081-7648-4ed9-a4af-465ec3b94839",
-  "display_name": "PostgreSQL_conn1",
+  "display_name": "PostgreSQL_conn2",
   "name": "postgresql_conn1",
   "connector": {
     "name": "CData PostgreSQL",
